@@ -1,0 +1,425 @@
+{
+  "assets": {
+    "study": {
+      "file": "images/course-study.jpg",
+      "author": "tommao wang",
+      "url": "https://unsplash.com/photos/F66g4TUbdrw",
+      "license": "https://unsplash.com/license",
+      "alt": "图书馆中的学习者"
+    },
+    "exercise": {
+      "file": "images/course-exercise.jpg",
+      "author": "Michael Pointner",
+      "url": "https://unsplash.com/photos/l95oMx3CHPo",
+      "license": "https://unsplash.com/license",
+      "alt": "公园中的跑步者"
+    },
+    "transport": {
+      "file": "images/course-transport.jpg",
+      "author": "Tomas Hudolin",
+      "url": "https://unsplash.com/photos/HaPmIKzB3nE",
+      "license": "https://unsplash.com/license",
+      "alt": "伦敦街道与双层公交车"
+    },
+    "law": {
+      "file": "images/course-law.jpg",
+      "author": "Sasun Bughdaryan",
+      "url": "https://unsplash.com/photos/FaTLrG5-ViE",
+      "license": "https://unsplash.com/license",
+      "alt": "法槌与法律书籍"
+    },
+    "travel": {
+      "file": "images/course-travel.jpg",
+      "author": "Dominik Sostmann",
+      "url": "https://unsplash.com/photos/44kbHMzHWmE",
+      "license": "https://unsplash.com/license",
+      "alt": "地图、护照与相机"
+    },
+    "housing": {
+      "file": "images/course-housing.jpg",
+      "author": "Scott Webb",
+      "url": "https://unsplash.com/photos/1ddol8rgUH8",
+      "license": "https://unsplash.com/license",
+      "alt": "树木旁的住宅"
+    },
+    "contract": {
+      "file": "images/course-contract.jpg",
+      "author": "Vitaly Gariev",
+      "url": "https://unsplash.com/photos/FKnEYIEVOyI",
+      "license": "https://unsplash.com/license",
+      "alt": "商务人士讨论与签订合同"
+    },
+    "technology": {
+      "file": "images/course-technology.jpg",
+      "author": "Planet Volumes",
+      "url": "https://unsplash.com/photos/-watxsKZK9E",
+      "license": "https://unsplash.com/license",
+      "alt": "人工智能对话界面"
+    },
+    "research": {
+      "author": "MJ Duford",
+      "url": "https://unsplash.com/photos/P_5mirRrg0k",
+      "license": "https://unsplash.com/license",
+      "file": "images/research.jpg",
+      "alt": "放大镜与笔记本电脑"
+    },
+    "audience": {
+      "author": "Dan Taylor",
+      "url": "https://unsplash.com/photos/fT3RcZtiDYQ",
+      "license": "https://unsplash.com/license",
+      "file": "images/audience.jpg",
+      "alt": "活动中的听众"
+    },
+    "team": {
+      "author": "airfocus",
+      "url": "https://unsplash.com/photos/Zu2JOWDXAt4",
+      "license": "https://unsplash.com/license",
+      "file": "images/team.jpg",
+      "alt": "团队规划工作"
+    },
+    "social": {
+      "author": "Nathan Dumlao",
+      "url": "https://unsplash.com/photos/kLmt1mpGJVg",
+      "license": "https://unsplash.com/license",
+      "file": "images/social.jpg",
+      "alt": "社交媒体应用"
+    },
+    "create": {
+      "author": "Jakob Owens",
+      "url": "https://unsplash.com/photos/4WoyTPMYb_E",
+      "license": "https://unsplash.com/license",
+      "file": "images/create.jpg",
+      "alt": "视频拍摄现场"
+    },
+    "forest": {
+      "author": "Diogo Nunes",
+      "url": "https://unsplash.com/photos/UOkZT4JT8fw",
+      "license": "https://unsplash.com/license",
+      "file": "images/forest.jpg",
+      "alt": "森林与自然环境"
+    },
+    "analytics": {
+      "author": "1981 Digital",
+      "url": "https://unsplash.com/photos/yqaskj8lQBE",
+      "license": "https://unsplash.com/license",
+      "file": "images/analytics.jpg",
+      "alt": "数据分析图表"
+    },
+    "money": {
+      "author": "Jakub Żerdzicki",
+      "url": "https://unsplash.com/photos/BgUaj6JlyNs",
+      "license": "https://unsplash.com/license",
+      "file": "images/money.jpg",
+      "alt": "计算器与钞票"
+    },
+    "cart": {
+      "author": "David Clarke",
+      "url": "https://unsplash.com/photos/wQSe8GKVKoE",
+      "license": "https://unsplash.com/license",
+      "file": "images/cart.jpg",
+      "alt": "购物车"
+    }
+  },
+  "days": [
+    {
+      "day": 1,
+      "topic": "认识自己与工作",
+      "asset": "team",
+      "author": "airfocus",
+      "url": "https://unsplash.com/photos/Zu2JOWDXAt4",
+      "license": "https://unsplash.com/license",
+      "file": "images/team.jpg",
+      "alt": "团队规划工作"
+    },
+    {
+      "day": 2,
+      "topic": "日常习惯与学习",
+      "asset": "study",
+      "file": "images/course-study.jpg",
+      "author": "tommao wang",
+      "url": "https://unsplash.com/photos/F66g4TUbdrw",
+      "license": "https://unsplash.com/license",
+      "alt": "图书馆中的学习者"
+    },
+    {
+      "day": 3,
+      "topic": "受众与内容",
+      "asset": "audience",
+      "author": "Dan Taylor",
+      "url": "https://unsplash.com/photos/fT3RcZtiDYQ",
+      "license": "https://unsplash.com/license",
+      "file": "images/audience.jpg",
+      "alt": "活动中的听众"
+    },
+    {
+      "day": 4,
+      "topic": "讲述过去的一天",
+      "asset": "contract",
+      "file": "images/course-contract.jpg",
+      "author": "Vitaly Gariev",
+      "url": "https://unsplash.com/photos/FKnEYIEVOyI",
+      "license": "https://unsplash.com/license",
+      "alt": "商务人士讨论与签订合同"
+    },
+    {
+      "day": 5,
+      "topic": "城市与交通",
+      "asset": "transport",
+      "file": "images/course-transport.jpg",
+      "author": "Tomas Hudolin",
+      "url": "https://unsplash.com/photos/HaPmIKzB3nE",
+      "license": "https://unsplash.com/license",
+      "alt": "伦敦街道与双层公交车"
+    },
+    {
+      "day": 6,
+      "topic": "购物与转化",
+      "asset": "cart",
+      "author": "David Clarke",
+      "url": "https://unsplash.com/photos/wQSe8GKVKoE",
+      "license": "https://unsplash.com/license",
+      "file": "images/cart.jpg",
+      "alt": "购物车"
+    },
+    {
+      "day": 7,
+      "topic": "第一周复盘",
+      "asset": "study",
+      "file": "images/course-study.jpg",
+      "author": "tommao wang",
+      "url": "https://unsplash.com/photos/F66g4TUbdrw",
+      "license": "https://unsplash.com/license",
+      "alt": "图书馆中的学习者"
+    },
+    {
+      "day": 8,
+      "topic": "教育与线上学习",
+      "asset": "study",
+      "file": "images/course-study.jpg",
+      "author": "tommao wang",
+      "url": "https://unsplash.com/photos/F66g4TUbdrw",
+      "license": "https://unsplash.com/license",
+      "alt": "图书馆中的学习者"
+    },
+    {
+      "day": 9,
+      "topic": "环保与可持续消费",
+      "asset": "forest",
+      "author": "Diogo Nunes",
+      "url": "https://unsplash.com/photos/UOkZT4JT8fw",
+      "license": "https://unsplash.com/license",
+      "file": "images/forest.jpg",
+      "alt": "森林与自然环境"
+    },
+    {
+      "day": 10,
+      "topic": "预算与广告投放",
+      "asset": "money",
+      "author": "Jakub Żerdzicki",
+      "url": "https://unsplash.com/photos/BgUaj6JlyNs",
+      "license": "https://unsplash.com/license",
+      "file": "images/money.jpg",
+      "alt": "计算器与钞票"
+    },
+    {
+      "day": 11,
+      "topic": "讲述一段经历",
+      "asset": "contract",
+      "file": "images/course-contract.jpg",
+      "author": "Vitaly Gariev",
+      "url": "https://unsplash.com/photos/FKnEYIEVOyI",
+      "license": "https://unsplash.com/license",
+      "alt": "商务人士讨论与签订合同"
+    },
+    {
+      "day": 12,
+      "topic": "健康与生活平衡",
+      "asset": "exercise",
+      "file": "images/course-exercise.jpg",
+      "author": "Michael Pointner",
+      "url": "https://unsplash.com/photos/l95oMx3CHPo",
+      "license": "https://unsplash.com/license",
+      "alt": "公园中的跑步者"
+    },
+    {
+      "day": 13,
+      "topic": "产品说明与客服",
+      "asset": "contract",
+      "file": "images/course-contract.jpg",
+      "author": "Vitaly Gariev",
+      "url": "https://unsplash.com/photos/FKnEYIEVOyI",
+      "license": "https://unsplash.com/license",
+      "alt": "商务人士讨论与签订合同"
+    },
+    {
+      "day": 14,
+      "topic": "第二周复盘",
+      "asset": "research",
+      "author": "MJ Duford",
+      "url": "https://unsplash.com/photos/P_5mirRrg0k",
+      "license": "https://unsplash.com/license",
+      "file": "images/research.jpg",
+      "alt": "放大镜与笔记本电脑"
+    },
+    {
+      "day": 15,
+      "topic": "科技与人工智能",
+      "asset": "technology",
+      "file": "images/course-technology.jpg",
+      "author": "Planet Volumes",
+      "url": "https://unsplash.com/photos/-watxsKZK9E",
+      "license": "https://unsplash.com/license",
+      "alt": "人工智能对话界面"
+    },
+    {
+      "day": 16,
+      "topic": "悬疑故事与证据",
+      "asset": "research",
+      "author": "MJ Duford",
+      "url": "https://unsplash.com/photos/P_5mirRrg0k",
+      "license": "https://unsplash.com/license",
+      "file": "images/research.jpg",
+      "alt": "放大镜与笔记本电脑"
+    },
+    {
+      "day": 17,
+      "topic": "法律与公平",
+      "asset": "law",
+      "file": "images/course-law.jpg",
+      "author": "Sasun Bughdaryan",
+      "url": "https://unsplash.com/photos/FaTLrG5-ViE",
+      "license": "https://unsplash.com/license",
+      "alt": "法槌与法律书籍"
+    },
+    {
+      "day": 18,
+      "topic": "社交媒体与信任",
+      "asset": "social",
+      "author": "Nathan Dumlao",
+      "url": "https://unsplash.com/photos/kLmt1mpGJVg",
+      "license": "https://unsplash.com/license",
+      "file": "images/social.jpg",
+      "alt": "社交媒体应用"
+    },
+    {
+      "day": 19,
+      "topic": "旅游与本地化",
+      "asset": "travel",
+      "file": "images/course-travel.jpg",
+      "author": "Dominik Sostmann",
+      "url": "https://unsplash.com/photos/44kbHMzHWmE",
+      "license": "https://unsplash.com/license",
+      "alt": "地图、护照与相机"
+    },
+    {
+      "day": 20,
+      "topic": "远程协作与会议",
+      "asset": "team",
+      "author": "airfocus",
+      "url": "https://unsplash.com/photos/Zu2JOWDXAt4",
+      "license": "https://unsplash.com/license",
+      "file": "images/team.jpg",
+      "alt": "团队规划工作"
+    },
+    {
+      "day": 21,
+      "topic": "第三周复盘",
+      "asset": "study",
+      "file": "images/course-study.jpg",
+      "author": "tommao wang",
+      "url": "https://unsplash.com/photos/F66g4TUbdrw",
+      "license": "https://unsplash.com/license",
+      "alt": "图书馆中的学习者"
+    },
+    {
+      "day": 22,
+      "topic": "城市与住房",
+      "asset": "housing",
+      "file": "images/course-housing.jpg",
+      "author": "Scott Webb",
+      "url": "https://unsplash.com/photos/1ddol8rgUH8",
+      "license": "https://unsplash.com/license",
+      "alt": "树木旁的住宅"
+    },
+    {
+      "day": 23,
+      "topic": "媒体与信息核验",
+      "asset": "research",
+      "author": "MJ Duford",
+      "url": "https://unsplash.com/photos/P_5mirRrg0k",
+      "license": "https://unsplash.com/license",
+      "file": "images/research.jpg",
+      "alt": "放大镜与笔记本电脑"
+    },
+    {
+      "day": 24,
+      "topic": "长文阅读：消费决策",
+      "asset": "cart",
+      "author": "David Clarke",
+      "url": "https://unsplash.com/photos/wQSe8GKVKoE",
+      "license": "https://unsplash.com/license",
+      "file": "images/cart.jpg",
+      "alt": "购物车"
+    },
+    {
+      "day": 25,
+      "topic": "写作：双边讨论",
+      "asset": "audience",
+      "author": "Dan Taylor",
+      "url": "https://unsplash.com/photos/fT3RcZtiDYQ",
+      "license": "https://unsplash.com/license",
+      "file": "images/audience.jpg",
+      "alt": "活动中的听众"
+    },
+    {
+      "day": 26,
+      "topic": "写作：问题与解决办法",
+      "asset": "transport",
+      "file": "images/course-transport.jpg",
+      "author": "Tomas Hudolin",
+      "url": "https://unsplash.com/photos/HaPmIKzB3nE",
+      "license": "https://unsplash.com/license",
+      "alt": "伦敦街道与双层公交车"
+    },
+    {
+      "day": 27,
+      "topic": "数据汇报与图表",
+      "asset": "analytics",
+      "author": "1981 Digital",
+      "url": "https://unsplash.com/photos/yqaskj8lQBE",
+      "license": "https://unsplash.com/license",
+      "file": "images/analytics.jpg",
+      "alt": "数据分析图表"
+    },
+    {
+      "day": 28,
+      "topic": "长文阅读：技术与工作",
+      "asset": "technology",
+      "file": "images/course-technology.jpg",
+      "author": "Planet Volumes",
+      "url": "https://unsplash.com/photos/-watxsKZK9E",
+      "license": "https://unsplash.com/license",
+      "alt": "人工智能对话界面"
+    },
+    {
+      "day": 29,
+      "topic": "综合情境：跨境提案",
+      "asset": "contract",
+      "file": "images/course-contract.jpg",
+      "author": "Vitaly Gariev",
+      "url": "https://unsplash.com/photos/FKnEYIEVOyI",
+      "license": "https://unsplash.com/license",
+      "alt": "商务人士讨论与签订合同"
+    },
+    {
+      "day": 30,
+      "topic": "月末复盘与下一阶段",
+      "asset": "study",
+      "file": "images/course-study.jpg",
+      "author": "tommao wang",
+      "url": "https://unsplash.com/photos/F66g4TUbdrw",
+      "license": "https://unsplash.com/license",
+      "alt": "图书馆中的学习者"
+    }
+  ]
+}

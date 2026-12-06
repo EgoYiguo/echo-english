@@ -1,0 +1,47 @@
+{
+  "research": {
+    "author": "MJ Duford",
+    "url": "https://unsplash.com/photos/P_5mirRrg0k",
+    "license": "https://unsplash.com/license"
+  },
+  "audience": {
+    "author": "Dan Taylor",
+    "url": "https://unsplash.com/photos/fT3RcZtiDYQ",
+    "license": "https://unsplash.com/license"
+  },
+  "team": {
+    "author": "airfocus",
+    "url": "https://unsplash.com/photos/Zu2JOWDXAt4",
+    "license": "https://unsplash.com/license"
+  },
+  "social": {
+    "author": "Nathan Dumlao",
+    "url": "https://unsplash.com/photos/kLmt1mpGJVg",
+    "license": "https://unsplash.com/license"
+  },
+  "create": {
+    "author": "Jakob Owens",
+    "url": "https://unsplash.com/photos/4WoyTPMYb_E",
+    "license": "https://unsplash.com/license"
+  },
+  "forest": {
+    "author": "Diogo Nunes",
+    "url": "https://unsplash.com/photos/UOkZT4JT8fw",
+    "license": "https://unsplash.com/license"
+  },
+  "analytics": {
+    "author": "1981 Digital",
+    "url": "https://unsplash.com/photos/yqaskj8lQBE",
+    "license": "https://unsplash.com/license"
+  },
+  "money": {
+    "author": "Jakub Żerdzicki",
+    "url": "https://unsplash.com/photos/BgUaj6JlyNs",
+    "license": "https://unsplash.com/license"
+  },
+  "cart": {
+    "author": "David Clarke",
+    "url": "https://unsplash.com/photos/wQSe8GKVKoE",
+    "license": "https://unsplash.com/license"
+  }
+}
