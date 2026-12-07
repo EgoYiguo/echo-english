@@ -8,5 +8,5 @@ const finalCardShow=showAcademy;showAcademy=function(){finalCardShow();if(academ
 const freeDialog=wordDialog;wordDialog=function(v){const positions={'n.':'名词','v.':'动词','adj.':'形容词','adv.':'副词'};const p=(v.pos||'').split('/').map(x=>positions[x]||x).join('、');freeDialog({...v,pos:p})};
 const mottoLine=document.querySelector('.echo-motto');if(mottoLine)mottoLine.textContent='Echo’s brilliance is nothing short of extraordinary.';
 const cleanHome=home;home=function(){cleanHome();app.querySelector('.shelf-title .sub')?.remove()};
-const homeStyle=document.createElement('link');homeStyle.rel='stylesheet';homeStyle.href='./home-refresh.css';document.head.append(homeStyle);const homeScript=document.createElement('script');homeScript.src='./home-refresh.js?v=15';document.body.append(homeScript);
+const homeStyle=document.createElement('link');homeStyle.rel='stylesheet';homeStyle.href='./home-refresh.css';document.head.append(homeStyle);const homeScript=document.createElement('script');homeScript.src='./home-refresh.js?v=16';document.body.append(homeScript);
 if(page==='academy')showAcademy();else if(page==='home')render();

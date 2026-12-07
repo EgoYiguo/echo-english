@@ -6,3 +6,6 @@
 .lookup-meaning{display:block;font-size:24px;color:#2b4a1b;margin:18px 0}.lookup-source{display:block;color:#60714e;font-size:13px;margin-top:18px}.free-word-dialog button.primary{min-height:44px;margin-top:10px}
 
 .card-word-line{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;margin:24px 0 16px}.card-word-line .academy-word{margin:0;min-width:0;overflow-wrap:anywhere}.card-word-translation{font:600 clamp(22px,2vw,30px)/1.4 system-ui,sans-serif;color:#304a20;overflow-wrap:anywhere}
+
+.listening-selection-note{flex-basis:100%;font:14px/1.6 system-ui;color:#48612f}.inline-word.listening-selected-word{background:#c9de91!important;color:#263d14!important;box-shadow:0 0 0 2px #789846;border-radius:4px}
+#courseTranscript .inline-word{-webkit-user-select:text;user-select:text}
