@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="587" viewBox="0 0 720 440" role="img"><title>liability</title><rect width="720" height="440" rx="24" fill="#faf9f3"/><circle cx="664" cy="49" r="98" fill="#e6eddb" opacity=".62"/><circle cx="44" cy="390" r="108" fill="#e8edf0" opacity=".65"/><rect x="72" y="102" width="248" height="224" rx="24" fill="#fffdf8" stroke="#dce9d5" stroke-width="2"/><rect x="400" y="102" width="248" height="224" rx="24" fill="#fffdf8" stroke="#e9eff1" stroke-width="2"/><g transform="translate(153,123) scale(3.66667)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 22V12" />
+  <path d="m16.5 14.5 5 5" />
+  <path d="m16.5 19.5 5-5" />
+  <path d="M21 10.5V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.13-.074" />
+  <path d="M3.29 7 12 12l8.71-5" />
+  <path d="m7.5 4.27 8.997 5.148" />
+</g><g transform="translate(480,123) scale(3.66667)" fill="none" stroke="#66879a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</g><text x="196" y="280" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#52764e" text-anchor="middle">DAMAGE</text><text x="524" y="280" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#66879a" text-anchor="middle">RESPONSIBLE</text><text x="360" y="383" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">DAMAGE / RESPONSIBLE</text></svg>

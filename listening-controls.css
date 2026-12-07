@@ -9,3 +9,7 @@
 
 .listening-selection-note{flex-basis:100%;font:14px/1.6 system-ui;color:#48612f}.inline-word.listening-selected-word{background:#c9de91!important;color:#263d14!important;box-shadow:0 0 0 2px #789846;border-radius:4px}
 #courseTranscript .inline-word{-webkit-user-select:text;user-select:text}
+
+#academyContent .academy-credit{display:none}.meaning-learning-image{object-fit:contain!important;background:#faf9f3!important}.meaning-diagram{padding:0!important}.meaning-image-note{font:15px/1.8 system-ui;color:#52674a;border-left:3px solid #9caf7f;padding:8px 12px;background:#f1f5e8;border-radius:0 9px 9px 0}.meaning-image-retry{margin:10px}
+
+.studybook img{filter:brightness(.48)}.studybook .bookcopy{text-shadow:0 2px 8px #0e251caa}

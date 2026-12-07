@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="640" viewBox="0 0 420 640"><rect width="420" height="640" fill="#3d4b4c"/><g opacity=".2"><circle cx="335" cy="94" r="185" fill="#b7c991" stroke="none" stroke-width="2"/><circle cx="40" cy="570" r="188" fill="#718c7b" stroke="none" stroke-width="2"/></g><rect x="48" y="177" width="324" height="282" rx="24" fill="#f2f0de" stroke="none" stroke-width="2"/><g transform="translate(102,219) scale(8.91667)" fill="none" stroke="#405d4b" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21.54 15H17a2 2 0 0 0-2 2v4.54" />
+  <path d="M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" />
+  <path d="M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" />
+  <circle cx="12" cy="12" r="10" />
+</g><circle cx="305" cy="428" r="53" fill="#dfbe79" stroke="none" stroke-width="2"/><g transform="translate(271,393) scale(2.91667)" fill="none" stroke="#405d4b" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 12h.01" />
+  <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+  <path d="M22 13a18.15 18.15 0 0 1-20 0" />
+  <rect width="20" height="14" x="2" y="6" rx="2" />
+</g><path d="M62,530 Q132,492 202,535 T357,523" stroke="#e6dfc2" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>

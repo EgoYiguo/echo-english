@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="587" viewBox="0 0 720 440" role="img"><title>interpret</title><rect width="720" height="440" rx="24" fill="#faf9f3"/><circle cx="664" cy="49" r="98" fill="#e6eddb" opacity=".62"/><circle cx="44" cy="390" r="108" fill="#e8edf0" opacity=".65"/><rect x="80" y="104" width="240" height="195" rx="22" fill="#fffdf8" stroke="#dce9d5" stroke-width="2"/><rect x="400" y="104" width="240" height="195" rx="22" fill="#fffdf8" stroke="#e9eff1" stroke-width="2"/><g transform="translate(149,130) scale(4.00000)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</g><g transform="translate(470,130) scale(4.00000)" fill="none" stroke="#66879a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21.54 15H17a2 2 0 0 0-2 2v4.54" />
+  <path d="M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" />
+  <path d="M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" />
+  <circle cx="12" cy="12" r="10" />
+</g><line x1="334" y1="196" x2="385" y2="196" stroke="#52764e" stroke-width="4" stroke-linecap="round" /><path d="M376.7,201.6 L385,196 L376.7,190.4" stroke="#52764e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" /><text x="199" y="270" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#52764e" text-anchor="middle">HELLO</text><text x="520" y="270" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#66879a" text-anchor="middle">BONJOUR</text></svg>

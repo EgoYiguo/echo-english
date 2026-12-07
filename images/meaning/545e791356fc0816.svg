@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="587" viewBox="0 0 720 440" role="img"><title>currency</title><rect width="720" height="440" rx="24" fill="#faf9f3"/><circle cx="664" cy="49" r="98" fill="#e6eddb" opacity=".62"/><circle cx="44" cy="390" r="108" fill="#e8edf0" opacity=".65"/><rect x="72" y="102" width="248" height="224" rx="24" fill="#fffdf8" stroke="#dce9d5" stroke-width="2"/><rect x="400" y="102" width="248" height="224" rx="24" fill="#fffdf8" stroke="#e9eff1" stroke-width="2"/><g transform="translate(153,123) scale(3.66667)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="20" height="12" x="2" y="6" rx="2" />
+  <circle cx="12" cy="12" r="2" />
+  <path d="M6 12h.01M18 12h.01" />
+</g><g transform="translate(480,123) scale(3.66667)" fill="none" stroke="#66879a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" />
+  <path d="M15 6h1v4" />
+  <path d="m6.134 14.768.866-.5 2 3.464" />
+  <circle cx="16" cy="8" r="6" />
+</g><text x="196" y="280" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#52764e" text-anchor="middle">GBP</text><text x="524" y="280" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#66879a" text-anchor="middle">EUR / USD</text><text x="360" y="383" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">GBP / EUR / USD</text></svg>

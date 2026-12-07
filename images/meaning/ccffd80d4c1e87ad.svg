@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="587" viewBox="0 0 720 440" role="img"><title>defect</title><rect width="720" height="440" rx="24" fill="#faf9f3"/><circle cx="664" cy="49" r="98" fill="#e6eddb" opacity=".62"/><circle cx="44" cy="390" r="108" fill="#e8edf0" opacity=".65"/><circle cx="360" cy="218" r="139" fill="#dce9d5" stroke="none" stroke-width="2"/><g transform="translate(270,127) scale(7.50000)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 22V12" />
+  <path d="m16.5 14.5 5 5" />
+  <path d="m16.5 19.5 5-5" />
+  <path d="M21 10.5V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.13-.074" />
+  <path d="M3.29 7 12 12l8.71-5" />
+  <path d="m7.5 4.27 8.997 5.148" />
+</g><g transform="translate(511,204) scale(3.04167)" fill="none" stroke="#bd705e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 22V12" />
+  <path d="m16.5 14.5 5 5" />
+  <path d="m16.5 19.5 5-5" />
+  <path d="M21 10.5V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.13-.074" />
+  <path d="M3.29 7 12 12l8.71-5" />
+  <path d="m7.5 4.27 8.997 5.148" />
+</g><line x1="518" y1="133" x2="480" y2="188" stroke="#bd705e" stroke-width="4" stroke-linecap="round" /><path d="M480.0,178.0 L480,188 L489.3,184.4" stroke="#bd705e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" /><text x="360" y="390" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">ONE FAULT</text></svg>

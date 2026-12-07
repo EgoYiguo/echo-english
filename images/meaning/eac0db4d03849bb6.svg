@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="587" viewBox="0 0 720 440" role="img"><title>permission</title><rect width="720" height="440" rx="24" fill="#faf9f3"/><circle cx="664" cy="49" r="98" fill="#e6eddb" opacity=".62"/><circle cx="44" cy="390" r="108" fill="#e8edf0" opacity=".65"/><circle cx="360" cy="218" r="139" fill="#dce9d5" stroke="none" stroke-width="2"/><g transform="translate(270,127) scale(7.50000)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" />
+  <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" />
+</g><circle cx="361" cy="228" r="40" fill="#52764e" stroke="none" stroke-width="2"/><g transform="translate(329,197) scale(2.66667)" fill="none" stroke="#fffdf8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 6 9 17l-5-5" />
+</g><text x="360" y="390" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">ASK / ALLOWED</text></svg>

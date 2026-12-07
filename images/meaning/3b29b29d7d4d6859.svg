@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="587" viewBox="0 0 720 440" role="img"><title>quality</title><rect width="720" height="440" rx="24" fill="#faf9f3"/><circle cx="664" cy="49" r="98" fill="#e6eddb" opacity=".62"/><circle cx="44" cy="390" r="108" fill="#e8edf0" opacity=".65"/><rect x="70" y="74" width="258" height="265" rx="23" fill="#fffdf8" stroke="#e9eff1" stroke-width="2"/><rect x="392" y="74" width="258" height="265" rx="23" fill="#fffdf8" stroke="#dce9d5" stroke-width="2"/><g transform="translate(150,116) scale(4.33333)" fill="none" stroke="#66879a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</g><g transform="translate(470,116) scale(4.33333)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 22V12" />
+  <path d="m16 17 2 2 4-4" />
+  <path d="M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753" />
+  <path d="M3.29 7 12 12l8.71-5" />
+  <path d="m7.5 4.27 8.997 5.148" />
+</g><text x="199" y="286" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#66879a" text-anchor="middle">LASTS</text><text x="521" y="286" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#52764e" text-anchor="middle">RELIABLE</text><g transform="translate(334,177) scale(2.20833)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m18 8 4 4-4 4" />
+  <path d="M2 12h20" />
+  <path d="m6 8-4 4 4 4" />
+</g><text x="360" y="390" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">LASTS / RELIABLE</text></svg>

@@ -8,3 +8,5 @@ const beforeDirectWordLookup=showAcademy;showAcademy=function(){beforeDirectWord
 loadWordLookup().catch(()=>{});if(page==='academy'){layoutCardTranslation();bindDirectWordLookup();bindListeningSelection()}
 
 function layoutCardTranslation(){if(!academyData||academyMode!=='cards')return;app.querySelectorAll('#academyContent .academy-credit').forEach(p=>p.remove());const word=app.querySelector('.academy-word');if(!word)return;const line=document.createElement('div');line.className='card-word-line';word.before(line);line.append(word);if(academyReveal){const meaning=document.createElement('span');meaning.className='card-word-translation';meaning.lang='zh-CN';meaning.textContent=academyData.days[lessonDay].vocabulary[academyWord].meaning;line.append(meaning);app.querySelector('.structured-meaning .word-meaning-cn')?.remove()}}
+
+const meaningImageUI=document.createElement('script');meaningImageUI.src='./meaning-image-ui.js?v=17';document.body.append(meaningImageUI);

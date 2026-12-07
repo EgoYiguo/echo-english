@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="587" viewBox="0 0 720 440" role="img"><title>reuse</title><rect width="720" height="440" rx="24" fill="#faf9f3"/><circle cx="664" cy="49" r="98" fill="#e6eddb" opacity=".62"/><circle cx="44" cy="390" r="108" fill="#e8edf0" opacity=".65"/><path d="M210,120 C330,23 553,112 565,220" stroke="#52764e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" /><line x1="564" y1="220" x2="551" y2="194" stroke="#52764e" stroke-width="4" stroke-linecap="round" /><path d="M559.7,198.9 L551,194 L549.6,203.9" stroke="#52764e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" /><path d="M515,307 C350,414 159,320 151,210" stroke="#66879a" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" /><line x1="151" y1="210" x2="168" y2="236" stroke="#66879a" stroke-width="4" stroke-linecap="round" /><path d="M158.8,232.2 L168,236 L168.2,226.0" stroke="#66879a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" /><rect x="101" y="137" width="128" height="142" rx="20" fill="#fffdf8" stroke="none" stroke-width="2"/><circle cx="165.0" cy="204.0" r="53.199999999999996" fill="#dce9d5" stroke="none" stroke-width="2"/><g transform="translate(127.0,166.0) scale(3.16667)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.79 1.79 0 0 1-.004-1.784L7.196 9.5" />
+  <path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.78 1.78 0 0 0 0-1.775l-1.226-2.12" />
+  <path d="m14 16-3 3 3 3" />
+  <path d="M8.293 13.596 7.196 9.5 3.1 10.598" />
+  <path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.78 1.78 0 0 1 1.546.888l3.943 6.843" />
+  <path d="m13.378 9.633 4.096 1.098 1.097-4.096" />
+</g><text x="165" y="276" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">USE</text><rect x="491" y="137" width="128" height="142" rx="20" fill="#fffdf8" stroke="none" stroke-width="2"/><circle cx="555.0" cy="204.0" r="53.199999999999996" fill="#e9eff1" stroke="none" stroke-width="2"/><g transform="translate(517.0,166.0) scale(3.16667)" fill="none" stroke="#66879a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
+  <path d="M12 22V12" />
+  <polyline points="3.29 7 12 12 20.71 7" />
+  <path d="m7.5 4.27 9 5.15" />
+</g><text x="555" y="276" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">USE AGAIN</text><circle cx="360.0" cy="204.0" r="64.39999999999999" fill="#dce9d5" stroke="none" stroke-width="2"/><g transform="translate(314,158) scale(3.83333)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m2 9 3-3 3 3" />
+  <path d="M13 18H7a2 2 0 0 1-2-2V6" />
+  <path d="m22 15-3 3-3-3" />
+  <path d="M11 6h6a2 2 0 0 1 2 2v10" />
+</g><text x="360" y="390" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">USE / COLLECT / USE AGAIN</text></svg>

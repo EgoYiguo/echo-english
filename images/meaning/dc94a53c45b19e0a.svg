@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="587" viewBox="0 0 720 440" role="img"><title>tool</title><rect width="720" height="440" rx="24" fill="#faf9f3"/><circle cx="664" cy="49" r="98" fill="#e6eddb" opacity=".62"/><circle cx="44" cy="390" r="108" fill="#e8edf0" opacity=".65"/><rect x="66" y="141" width="128" height="142" rx="20" fill="#fffdf8" stroke="none" stroke-width="2"/><circle cx="130.0" cy="208.0" r="53.199999999999996" fill="#e9eff1" stroke="none" stroke-width="2"/><g transform="translate(92.0,170.0) scale(3.16667)" fill="none" stroke="#66879a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 20v2" />
+  <path d="M12 2v2" />
+  <path d="M17 20v2" />
+  <path d="M17 2v2" />
+  <path d="M2 12h2" />
+  <path d="M2 17h2" />
+  <path d="M2 7h2" />
+  <path d="M20 12h2" />
+  <path d="M20 17h2" />
+  <path d="M20 7h2" />
+  <path d="M7 20v2" />
+  <path d="M7 2v2" />
+  <rect x="4" y="4" width="16" height="16" rx="2" />
+  <rect x="8" y="8" width="8" height="8" rx="1" />
+</g><text x="130" y="280" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">INPUT</text><rect x="296" y="141" width="128" height="142" rx="20" fill="#fffdf8" stroke="none" stroke-width="2"/><circle cx="360.0" cy="208.0" r="53.199999999999996" fill="#dce9d5" stroke="none" stroke-width="2"/><g transform="translate(322.0,170.0) scale(3.16667)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+  <path d="M3 12a9 3 0 0 0 18 0" />
+</g><text x="360" y="280" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">PROCESS</text><rect x="526" y="141" width="128" height="142" rx="20" fill="#fffdf8" stroke="none" stroke-width="2"/><circle cx="590.0" cy="208.0" r="53.199999999999996" fill="#dce9d5" stroke="none" stroke-width="2"/><g transform="translate(552.0,170.0) scale(3.16667)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21.801 10A10 10 0 1 1 17 3.335" />
+  <path d="m9 11 3 3L22 4" />
+</g><text x="590" y="280" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">OUTPUT</text><line x1="210" y1="208" x2="278" y2="208" stroke="#52764e" stroke-width="4" stroke-linecap="round" /><path d="M269.7,213.6 L278,208 L269.7,202.4" stroke="#52764e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" /><line x1="440" y1="208" x2="507" y2="208" stroke="#52764e" stroke-width="4" stroke-linecap="round" /><path d="M498.7,213.6 L507,208 L498.7,202.4" stroke="#52764e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" /><text x="360" y="384" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">INPUT / PROCESS / OUTPUT</text></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="587" viewBox="0 0 720 440" role="img"><title>asynchronous</title><rect width="720" height="440" rx="24" fill="#faf9f3"/><circle cx="664" cy="49" r="98" fill="#e6eddb" opacity=".62"/><circle cx="44" cy="390" r="108" fill="#e8edf0" opacity=".65"/><circle cx="177.0" cy="180.0" r="91.0" fill="#dce9d5" stroke="none" stroke-width="2"/><g transform="translate(112,115) scale(5.41667)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+  <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" />
+</g><circle cx="543.0" cy="180.0" r="91.0" fill="#e9eff1" stroke="none" stroke-width="2"/><g transform="translate(478,115) scale(5.41667)" fill="none" stroke="#66879a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m18 8 4 4-4 4" />
+  <path d="M2 12h20" />
+  <path d="m6 8-4 4 4 4" />
+</g><line x1="265" y1="210" x2="450" y2="210" stroke="#b9c9b5" stroke-width="4" stroke-linecap="round" /><line x1="276" y1="195" x2="276" y2="225" stroke="#52764e" stroke-width="3" stroke-linecap="round" /><line x1="438" y1="195" x2="438" y2="225" stroke="#52764e" stroke-width="3" stroke-linecap="round" /><text x="360" y="365" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">SEND 09:00 / REPLY 14:00</text></svg>

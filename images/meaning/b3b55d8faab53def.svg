@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="587" viewBox="0 0 720 440" role="img"><title>phrase</title><rect width="720" height="440" rx="24" fill="#faf9f3"/><circle cx="664" cy="49" r="98" fill="#e6eddb" opacity=".62"/><circle cx="44" cy="390" r="108" fill="#e8edf0" opacity=".65"/><rect x="80" y="104" width="240" height="195" rx="22" fill="#fffdf8" stroke="#dce9d5" stroke-width="2"/><rect x="400" y="104" width="240" height="195" rx="22" fill="#fffdf8" stroke="#e9eff1" stroke-width="2"/><g transform="translate(149,130) scale(4.00000)" fill="none" stroke="#52764e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M2 10v3" />
+  <path d="M6 6v11" />
+  <path d="M10 3v18" />
+  <path d="M14 8v7" />
+  <path d="M18 5v13" />
+  <path d="M22 10v3" />
+</g><g transform="translate(470,130) scale(4.00000)" fill="none" stroke="#66879a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+  <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" />
+</g><line x1="334" y1="196" x2="385" y2="196" stroke="#52764e" stroke-width="4" stroke-linecap="round" /><path d="M376.7,201.6 L385,196 L376.7,190.4" stroke="#52764e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" /><text x="200" y="337" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">FORMAL</text><text x="520" y="337" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#344e44" text-anchor="middle">INFORMAL</text></svg>
