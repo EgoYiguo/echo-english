@@ -15,3 +15,6 @@ function applyMeaningImages(){
 }
 const beforeMeaningImageShow=showAcademy;showAcademy=function(){beforeMeaningImageShow();applyMeaningImages()};
 if(page==='academy')applyMeaningImages();
+const examPlanScript=document.createElement('script');
+examPlanScript.src='./exam-plan.js?v=21';
+document.body.append(examPlanScript);

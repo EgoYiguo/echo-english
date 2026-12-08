@@ -37,4 +37,4 @@ home=function(){homeWithShelf();const i=dailyIndex(),d=dailyExpressions[i],hero=
 document.body.classList.add('sage');render();
 let shownDailyIndex=dailyIndex();setInterval(()=>{const next=dailyIndex();if(next!==shownDailyIndex){shownDailyIndex=next;if(page==='home')render()}},60000);
 const glassStyle=document.createElement('link');glassStyle.rel='stylesheet';glassStyle.href='./glass.css';document.head.append(glassStyle);
-const monthScript=document.createElement('script');monthScript.src='./month.js?v=20';monthScript.onload=()=>{const css=document.createElement('link');css.rel='stylesheet';css.href='./academy.css';document.head.append(css);const js=document.createElement('script');js.src='./academy.js?v=20';document.body.append(js)};document.body.append(monthScript);
+const monthScript=document.createElement('script');monthScript.src='./month.js?v=21';monthScript.onload=()=>{const css=document.createElement('link');css.rel='stylesheet';css.href='./academy.css';document.head.append(css);const js=document.createElement('script');js.src='./academy.js?v=21';document.body.append(js)};document.body.append(monthScript);
