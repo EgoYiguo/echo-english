@@ -7534,7 +7534,8 @@
       "officialPractice": {
         "label": "IELTS 官方培训类样题",
         "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/general-training-test",
-        "instruction": "完成一组官方听力样题；口语按 Part 1 熟悉话题录音，记录答题依据与错误。"
+        "instruction": "完成一组官方听力样题；口语按 Part 1 熟悉话题录音，记录答题依据与错误。",
+        "optional": true
       },
       "writingTask": "基础段落练习"
     },
@@ -15070,7 +15071,8 @@
       "officialPractice": {
         "label": "IELTS 官方培训类样题",
         "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/general-training-test",
-        "instruction": "完成培训类阅读样题，并查看一封官方 Task 1 书信样题。"
+        "instruction": "完成培训类阅读样题，并查看一封官方 Task 1 书信样题。",
+        "optional": true
       },
       "writingTask": "基础段落练习"
     },
@@ -22606,7 +22608,8 @@
       "officialPractice": {
         "label": "IELTS 官方培训类样题",
         "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/general-training-test",
-        "instruction": "完成官方口语 Part 2/3 样题及培训类写作 Task 2 样题，对照评分标准自查。"
+        "instruction": "完成官方口语 Part 2/3 样题及培训类写作 Task 2 样题，对照评分标准自查。",
+        "optional": true
       },
       "writingTask": "培训类 Task 2 议论文过渡"
     },
@@ -32378,7 +32381,8 @@
       "officialPractice": {
         "label": "IELTS 官方培训类样题",
         "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/general-training-test",
-        "instruction": "完成一套官方培训类阅读与写作样题的限时练习，记录原始正确数和作文问题。"
+        "instruction": "完成一套官方培训类阅读与写作样题的限时练习，记录原始正确数和作文问题。",
+        "optional": true
       },
       "writingTask": "培训类 Task 2 议论文过渡"
     }
@@ -32412,6 +32416,11 @@
         "label": "British Council B1–B2 语法",
         "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
       }
-    ]
+    ],
+    "dailyMode": {
+      "minimum": "约 30–50 分钟，分三次完成：一段听读加一题、8–12 词加 5 词复习、一分钟口述或 3–5 句写作并重做一错题。",
+      "extended": "30 词课程池、完整听读/语法/拼写/写作，按精力选做。",
+      "reviewAfterDays": 14
+    }
   }
 }
