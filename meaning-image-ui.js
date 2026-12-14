@@ -18,7 +18,7 @@ function applyMeaningImages(){
 const beforeMeaningImageShow=showAcademy;showAcademy=function(){beforeMeaningImageShow();applyMeaningImages()};
 if(page==='academy')applyMeaningImages();
 const examPlanScript=document.createElement('script');
-examPlanScript.src='./exam-plan.js?v=36';
+examPlanScript.src='./exam-plan.js?v=37';
 document.body.append(examPlanScript);
 
 
