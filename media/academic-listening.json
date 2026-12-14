@@ -1,0 +1,666 @@
+{
+  "version": 1,
+  "sourceNote": "BBC Learning English 6 Minute English. All clips are public videos from the BBC Learning English channel. They are supplementary topical listening, not IELTS recordings or official IELTS materials. Embedded captions and availability depend on YouTube, the clip, and regional network access.",
+  "items": [
+    {
+      "day": 1,
+      "title": "Feed your brain",
+      "date": "2024-02-22",
+      "videoId": "FZDImEiPgMk",
+      "topic": "学习、记忆与营养",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-240222",
+      "videoUrl": "https://www.youtube.com/watch?v=FZDImEiPgMk",
+      "focus": "Discuss how diet can support brain function and why claims need evidence.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What is the central topic of the discussion?",
+          "options": [
+            "How nutrition may support brain function",
+            "Why universities require entrance exams",
+            "How to design a medical laboratory"
+          ],
+          "answer": 0,
+          "explanation": "The episode explores food and brain health."
+        },
+        {
+          "prompt": "What kind of conclusion is safest when discussing nutrition?",
+          "options": [
+            "A conclusion supported by appropriate evidence",
+            "A claim based on one personal example",
+            "A prediction that applies to every learner"
+          ],
+          "answer": 0,
+          "explanation": "Health claims need evidence and careful limits."
+        },
+        {
+          "prompt": "Which skill is practised by summarising the main point?",
+          "options": [
+            "Identifying a speaker’s central idea",
+            "Copying every sentence",
+            "Guessing a word from spelling"
+          ],
+          "answer": 0,
+          "explanation": "The task asks you to identify the overall idea."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 2,
+      "title": "Why read books, not screens?",
+      "date": "2024-07-25",
+      "videoId": "h_pvijqmolQ",
+      "topic": "阅读方式、专注力与理解",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-240725",
+      "videoUrl": "https://www.youtube.com/watch?v=h_pvijqmolQ",
+      "focus": "Compare reading on paper and screens, focusing on attention and deep reading.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "Which comparison is central to the episode?",
+          "options": [
+            "Reading on paper and reading on screens",
+            "Studying alone and studying in groups",
+            "Listening to podcasts and watching films"
+          ],
+          "answer": 0,
+          "explanation": "The speakers compare print and screen reading."
+        },
+        {
+          "prompt": "What does “deep reading” involve?",
+          "options": [
+            "Analysing a text to understand its meaning",
+            "Reading quickly without checking meaning",
+            "Memorising the page layout"
+          ],
+          "answer": 0,
+          "explanation": "Deep reading focuses on meaning and inference."
+        },
+        {
+          "prompt": "What should a reader consider before drawing a general conclusion?",
+          "options": [
+            "The evidence and limits of the comparison",
+            "Only personal preference",
+            "The colour of the device"
+          ],
+          "answer": 0,
+          "explanation": "The comparison needs evidence and context."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 3,
+      "title": "How babies learn to talk",
+      "date": "2024-11-28",
+      "videoId": "1lNbOH-cvl8",
+      "topic": "语言习得与儿童发展",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-241128",
+      "videoUrl": "https://www.youtube.com/watch?v=1lNbOH-cvl8",
+      "focus": "Listen for the stages and social conditions involved in early language development.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What ability do the speakers discuss?",
+          "options": [
+            "How babies develop language",
+            "How adults learn academic writing",
+            "How children memorise numbers"
+          ],
+          "answer": 0,
+          "explanation": "The episode concerns early speech and language development."
+        },
+        {
+          "prompt": "Which factor is most relevant to language learning?",
+          "options": [
+            "Exposure and interaction",
+            "The number of written exams",
+            "The cost of books"
+          ],
+          "answer": 0,
+          "explanation": "The discussion covers how children acquire language."
+        },
+        {
+          "prompt": "Why is development better described as a process?",
+          "options": [
+            "Children build skills over time",
+            "Every child learns in exactly one lesson",
+            "Vocabulary develops only after reading"
+          ],
+          "answer": 0,
+          "explanation": "Language acquisition involves stages and continued input."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 4,
+      "title": "How learning to read changes lives",
+      "date": "2024-06-27",
+      "videoId": "WunqZ9SF4hU",
+      "topic": "读写能力与教育机会",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-240627",
+      "videoUrl": "https://www.youtube.com/watch?v=WunqZ9SF4hU",
+      "focus": "Explore how literacy can affect education, independence and participation in society.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What change is associated with learning to read and write?",
+          "options": [
+            "Greater access to information and participation",
+            "A complete end to educational inequality",
+            "Less need for communication"
+          ],
+          "answer": 0,
+          "explanation": "Literacy can open educational and social opportunities."
+        },
+        {
+          "prompt": "What does the discussion suggest about literacy?",
+          "options": [
+            "It can affect people’s choices and independence",
+            "It is useful only for school exams",
+            "It has no effect outside the classroom"
+          ],
+          "answer": 0,
+          "explanation": "The episode connects literacy with people’s lives."
+        },
+        {
+          "prompt": "Which is the best summary?",
+          "options": [
+            "Literacy can expand opportunities, although access matters.",
+            "Reading is only a private hobby.",
+            "Technology has made education unnecessary."
+          ],
+          "answer": 0,
+          "explanation": "The topic concerns literacy’s broader impact."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 5,
+      "title": "Saving water in the driest place on Earth",
+      "date": "2024-09-19",
+      "videoId": "JFIhleM0Kbo",
+      "topic": "水资源、农业与创新",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-240919",
+      "videoUrl": "https://www.youtube.com/watch?v=JFIhleM0Kbo",
+      "focus": "Follow the problem of water scarcity and an agricultural response.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What problem does the episode focus on?",
+          "options": [
+            "Growing crops where water is scarce",
+            "Reducing noise in large cities",
+            "Increasing library access"
+          ],
+          "answer": 0,
+          "explanation": "The discussion is about water scarcity and agriculture."
+        },
+        {
+          "prompt": "What is the proposed innovation used for?",
+          "options": [
+            "Helping soil retain water for crops",
+            "Producing drinking water from plastic",
+            "Measuring rainfall from space"
+          ],
+          "answer": 0,
+          "explanation": "The episode presents a method intended to improve water use in farming."
+        },
+        {
+          "prompt": "Why should the innovation be evaluated carefully?",
+          "options": [
+            "Its effectiveness and wider impact need evidence",
+            "A new method always works everywhere",
+            "Only its name matters"
+          ],
+          "answer": 0,
+          "explanation": "A solution must be assessed in its local context."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 6,
+      "title": "Can you trust ancestry DNA kits?",
+      "date": "2024-12-05",
+      "videoId": "aA35kVsHuCo",
+      "topic": "DNA证据、祖源与解释",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-241205",
+      "videoUrl": "https://www.youtube.com/watch?v=aA35kVsHuCo",
+      "focus": "Consider what genetic tests can show and why results need careful interpretation.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What do ancestry DNA kits analyse?",
+          "options": [
+            "Genetic information to estimate ancestry",
+            "A complete record of every historical relative",
+            "A person’s future health with certainty"
+          ],
+          "answer": 0,
+          "explanation": "The episode discusses DNA as evidence about ancestry."
+        },
+        {
+          "prompt": "Why should results be interpreted cautiously?",
+          "options": [
+            "Estimates depend on data and comparison groups",
+            "DNA gives a complete family history",
+            "All companies use identical reference data"
+          ],
+          "answer": 0,
+          "explanation": "Genetic estimates have limits and depend on comparison data."
+        },
+        {
+          "prompt": "What is the key critical-reading question?",
+          "options": [
+            "What can this evidence actually establish?",
+            "How attractive is the test kit?",
+            "How quickly can results arrive?"
+          ],
+          "answer": 0,
+          "explanation": "The topic invites evaluation of evidence and its limits."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 7,
+      "title": "What makes a great library?",
+      "date": "2024-03-14",
+      "videoId": "tD-6xHAHrQ4",
+      "topic": "公共图书馆与社区学习",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-240314",
+      "videoUrl": "https://www.youtube.com/watch?v=tD-6xHAHrQ4",
+      "focus": "Discuss the educational and social functions of a public library.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "Which function of libraries is discussed?",
+          "options": [
+            "Providing knowledge and community access",
+            "Selling digital devices",
+            "Replacing all schools"
+          ],
+          "answer": 0,
+          "explanation": "The episode considers libraries as public learning spaces."
+        },
+        {
+          "prompt": "Why might a library serve people beyond book readers?",
+          "options": [
+            "It offers access to information and shared facilities",
+            "It prevents people from using the internet",
+            "It provides the same service to every community"
+          ],
+          "answer": 0,
+          "explanation": "Libraries may support several community needs."
+        },
+        {
+          "prompt": "What evidence would help assess a library service?",
+          "options": [
+            "How different community members use it",
+            "The building’s colour alone",
+            "One visitor’s opinion as a universal result"
+          ],
+          "answer": 0,
+          "explanation": "Usage and community needs are relevant evidence."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 8,
+      "title": "AI to reduce animal testing",
+      "date": "2024-07-18",
+      "videoId": "1niTruE-PNs",
+      "topic": "人工智能、生物医学与研究伦理",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-240718",
+      "videoUrl": "https://www.youtube.com/watch?v=1niTruE-PNs",
+      "focus": "Examine whether AI can reduce animal testing and what limits remain.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What possibility is explored?",
+          "options": [
+            "AI may reduce some animal testing",
+            "AI can remove every ethical question",
+            "Animals can replace computer models"
+          ],
+          "answer": 0,
+          "explanation": "The discussion considers AI as a possible alternative or complement."
+        },
+        {
+          "prompt": "Why is further validation necessary?",
+          "options": [
+            "Models must be checked against reliable evidence",
+            "Computer predictions are always correct",
+            "Research methods never have limitations"
+          ],
+          "answer": 0,
+          "explanation": "Scientific predictions require validation."
+        },
+        {
+          "prompt": "What ethical issue remains?",
+          "options": [
+            "How to protect people and animals while testing medicines",
+            "Whether researchers should record results",
+            "Whether evidence is needed"
+          ],
+          "answer": 0,
+          "explanation": "Reducing animal testing does not remove all research-ethics questions."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 9,
+      "title": "Rethinking dyslexia",
+      "date": "2026-02-05",
+      "videoId": "GiQZAXCjsf4",
+      "topic": "神经多样性与教育支持",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260205",
+      "videoUrl": "https://www.youtube.com/watch?v=GiQZAXCjsf4",
+      "focus": "Hear how different information processing may affect learning and strengths.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What is dyslexia associated with?",
+          "options": [
+            "Difficulty with reading, writing or spelling",
+            "An inability to learn any subject",
+            "A lack of intelligence"
+          ],
+          "answer": 0,
+          "explanation": "The episode discusses dyslexia and information processing."
+        },
+        {
+          "prompt": "What perspective does the episode explore?",
+          "options": [
+            "Different processing may also involve strengths",
+            "Every learner needs exactly the same support",
+            "A diagnosis predicts every outcome"
+          ],
+          "answer": 0,
+          "explanation": "The discussion considers both challenges and possible strengths."
+        },
+        {
+          "prompt": "What is a useful educational response?",
+          "options": [
+            "Recognise different needs and assess learners fairly",
+            "Assume one method suits everyone",
+            "Ignore evidence about learning needs"
+          ],
+          "answer": 0,
+          "explanation": "Support should respond to individual learning needs."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 10,
+      "title": "The science of falling in love",
+      "date": "2024-08-01",
+      "videoId": "Tp8xIgyyK7I",
+      "topic": "大脑、激素与行为",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-240801",
+      "videoUrl": "https://www.youtube.com/watch?v=Tp8xIgyyK7I",
+      "focus": "Listen for the biological processes used to explain attraction and emotion.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "Which field is used to discuss falling in love?",
+          "options": [
+            "Biology and brain chemistry",
+            "Urban transport planning",
+            "Literary translation"
+          ],
+          "answer": 0,
+          "explanation": "The episode connects emotion with biological processes."
+        },
+        {
+          "prompt": "Why should a scientific explanation be treated as one perspective?",
+          "options": [
+            "Human behaviour is complex and individual experiences vary",
+            "One hormone explains every relationship",
+            "Personal context never matters"
+          ],
+          "answer": 0,
+          "explanation": "A biological account does not explain every aspect of experience."
+        },
+        {
+          "prompt": "Which detail is an example of scientific evidence?",
+          "options": [
+            "A measured relationship between a biological process and behaviour",
+            "A metaphor alone",
+            "A personal preference presented as a fact"
+          ],
+          "answer": 0,
+          "explanation": "Evidence needs observations or research, not only imagery."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 11,
+      "title": "The secrets to a healthy old age",
+      "date": "2024-11-21",
+      "videoId": "rTSSchYtAXk",
+      "topic": "老龄化与公共健康",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-241121",
+      "videoUrl": "https://www.youtube.com/watch?v=rTSSchYtAXk",
+      "focus": "Consider evidence about health and wellbeing in later life.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What is the episode about?",
+          "options": [
+            "Factors connected with health in later life",
+            "The history of university libraries",
+            "Numeracy in primary school"
+          ],
+          "answer": 0,
+          "explanation": "The episode discusses healthy ageing."
+        },
+        {
+          "prompt": "What is a cautious way to interpret health advice?",
+          "options": [
+            "Consider the evidence and the population studied",
+            "Assume one finding applies to everyone",
+            "Ignore differences between people"
+          ],
+          "answer": 0,
+          "explanation": "Health conclusions need context."
+        },
+        {
+          "prompt": "Which outcome is broader than lifespan alone?",
+          "options": [
+            "Wellbeing and quality of life",
+            "The number of books published",
+            "The size of a research sample"
+          ],
+          "answer": 0,
+          "explanation": "Healthy ageing includes more than longevity."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 12,
+      "title": "Why you need a good night's sleep",
+      "date": "2024-10-31",
+      "videoId": "j2PdEQpu5js",
+      "topic": "睡眠、记忆与健康",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-241031",
+      "videoUrl": "https://www.youtube.com/watch?v=j2PdEQpu5js",
+      "focus": "Connect sleep with health, learning and memory consolidation.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What is one role of sleep discussed?",
+          "options": [
+            "Supporting health and memory",
+            "Replacing all revision",
+            "Preventing people from learning new things"
+          ],
+          "answer": 0,
+          "explanation": "The episode links sleep with health and learning."
+        },
+        {
+          "prompt": "What does memory consolidation mean?",
+          "options": [
+            "Stabilising and storing information over time",
+            "Forgetting information immediately",
+            "Reading a passage aloud"
+          ],
+          "answer": 0,
+          "explanation": "Consolidation concerns how memories are strengthened and stored."
+        },
+        {
+          "prompt": "What is the most reasonable study implication?",
+          "options": [
+            "Sleep should be considered part of a sustainable learning routine",
+            "More study hours always produce better results",
+            "Sleep has no relation to learning"
+          ],
+          "answer": 0,
+          "explanation": "The episode supports treating sleep as relevant to learning."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 13,
+      "title": "Kids and climate change",
+      "date": "2024-08-15",
+      "videoId": "a66Gx6c-ZeE",
+      "topic": "气候变化、焦虑与沟通",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-240815",
+      "videoUrl": "https://www.youtube.com/watch?v=a66Gx6c-ZeE",
+      "focus": "Discuss how young people experience climate change and the value of open discussion.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What concern do the speakers discuss?",
+          "options": [
+            "Young people’s feelings about climate change",
+            "The history of numerical systems",
+            "Access to DNA records"
+          ],
+          "answer": 0,
+          "explanation": "The episode discusses climate concern among young people."
+        },
+        {
+          "prompt": "What may open discussion help with?",
+          "options": [
+            "Understanding concerns and considering responses",
+            "Proving that every fear is accurate",
+            "Avoiding all climate information"
+          ],
+          "answer": 0,
+          "explanation": "The programme explores honest discussion and cooperation."
+        },
+        {
+          "prompt": "Which answer shows careful reasoning?",
+          "options": [
+            "Combine listening to people with checking climate evidence",
+            "Treat one person’s worry as proof of every claim",
+            "Avoid discussing the issue"
+          ],
+          "answer": 0,
+          "explanation": "Emotional experience matters, and factual claims still need evidence."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 14,
+      "title": "Plastic waste eaten by enzymes",
+      "date": "2024-02-29",
+      "videoId": "bRzP7hwIGWE",
+      "topic": "酶、塑料回收与科学创新",
+      "lessonUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-240229",
+      "videoUrl": "https://www.youtube.com/watch?v=bRzP7hwIGWE",
+      "focus": "Explain how enzymes may contribute to plastic recycling and what scaling challenges remain.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What can some enzymes do?",
+          "options": [
+            "Break down certain plastics into components",
+            "Turn every waste product into water",
+            "Stop all plastic production"
+          ],
+          "answer": 0,
+          "explanation": "The episode examines enzyme-based plastic recycling."
+        },
+        {
+          "prompt": "Why might the approach be promising but incomplete?",
+          "options": [
+            "Scaling and performance still need evaluation",
+            "The process has no possible application",
+            "Recycling has already ended plastic pollution"
+          ],
+          "answer": 0,
+          "explanation": "A promising method still faces practical limits."
+        },
+        {
+          "prompt": "What distinction should a listener make?",
+          "options": [
+            "A laboratory result and large-scale impact",
+            "A chemical and an animal",
+            "A question and a title"
+          ],
+          "answer": 0,
+          "explanation": "Evidence at one scale does not automatically prove impact at another."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    },
+    {
+      "day": 15,
+      "title": "The fear of numbers",
+      "date": "2022-04-09",
+      "videoId": "DvBWBSl2DKA",
+      "topic": "数字焦虑、统计与数据解读",
+      "lessonUrl": "https://www.youtube.com/watch?v=DvBWBSl2DKA",
+      "videoUrl": "https://www.youtube.com/watch?v=DvBWBSl2DKA",
+      "focus": "Consider how anxiety about numbers affects decisions and how numerical information can be misinterpreted.",
+      "source": "BBC Learning English · 6 Minute English",
+      "questions": [
+        {
+          "prompt": "What is “numeracy” most closely related to?",
+          "options": [
+            "Understanding and interpreting numerical information",
+            "Writing a family history",
+            "Learning to read music"
+          ],
+          "answer": 0,
+          "explanation": "The episode concerns comfort with numbers and interpreting data."
+        },
+        {
+          "prompt": "How can anxiety about numbers affect decisions?",
+          "options": [
+            "It may reduce confidence when interpreting data",
+            "It makes every statistic inaccurate",
+            "It guarantees advanced mathematical skill"
+          ],
+          "answer": 0,
+          "explanation": "The discussion links attitudes and number understanding."
+        },
+        {
+          "prompt": "What should readers do with a statistic?",
+          "options": [
+            "Check its context, units and source",
+            "Accept it because it contains a number",
+            "Ignore the sample behind it"
+          ],
+          "answer": 0,
+          "explanation": "Statistics should be interpreted in context."
+        }
+      ],
+      "gistPrompt": "用 2–3 句概括对话的核心问题、主要解释和结论。重点听观点，不必记住每个生词。"
+    }
+  ]
+}
