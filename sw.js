@@ -1,4 +1,4 @@
-const CACHE='atelier-v37';
+const CACHE='atelier-v38';
 const CORE=['./','./style.css','./refinement.css','./sage.css','./glass.css','./academy.css','./exam-plan.css','./contrast-fix.css','./home-refresh.css','./home-refresh.js','./listening-controls.css','./listening-controls.js','./word-lookup.js','./meaning-image-ui.js','./exam-plan.js','./academic-listening.js','./academic-listening.css','./media/academic-listening.json','./images/meaning-images.json','./course/word-lookup.json','./course/reading-timings.json','./free-content-ui.js','./learning-upgrade.css','./learning-upgrade.js','./daily.js','./app.js','./refinement.js','./month.js','./academy.js','./study-progress.js','./course/curriculum.json','./course-basis.html','./month-plan.html','./images/course-credits.json','./audio/catalog.json','./icon.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(Promise.all([self.clients.claim(),caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('atelier-')&&k!==CACHE).map(k=>caches.delete(k))))])));
