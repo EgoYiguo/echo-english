@@ -55,7 +55,7 @@ const beforeExamHome=home;
 home=function(){beforeExamHome();const sessions=app.querySelectorAll('.session');const mins=['55–65 分钟','40–45 分钟','100–110 分钟'];sessions.forEach((s,i)=>{const sub=s.querySelector('.sub');if(sub)sub.textContent=mins[i]+' · '+['站内听读 + 官方来源补充练习 + 错因','30 词回忆默写 + 语法 + 到期复习','口语录音两遍 + 写作修改 + 综合复盘'][i]});const grid=app.querySelector('.grid3');if(grid){const note=document.createElement('section');note.className='panel exam-home-goal';note.innerHTML='<strong>2027 年 3 月下旬 · IELTS Academic</strong><p>目标总分 6.5，听、读、写、说各至少 6.0。首月每天约 3 小时 15 分至 3 小时 40 分；每周做官方样题测评并记录错因。</p><a href="./course-basis.html">查看训练依据与进度安排</a>';grid.after(note)}const progress=app.querySelector('.home-progress-panels');if(progress){const h=progress.querySelector('h2');if(h)h.textContent='站内练习进度';const details=progress.querySelector('details p');if(details)details.textContent='进度仅统计站内 7 项记录：理解、填空、语法、30 词默写、阅读复述、写作和口语笔记。外部来源练习请在当日执行清单勾选并记录结果；提交开放题不表示雅思达标。'}};
 const examStyle=document.createElement('link');examStyle.rel='stylesheet';examStyle.href='./exam-plan.css?v=37';document.head.append(examStyle);
 if(page==='academy')showAcademy();else if(page==='home')render();
-const academicListeningScript=document.createElement('script');academicListeningScript.src='./academic-listening.js?v=4';academicListeningScript.onload=()=>{if(page==='academy'&&academyMode==='morning')showAcademy()};document.body.append(academicListeningScript);
+const academicListeningScript=document.createElement('script');academicListeningScript.src='./academic-listening.js?v=5';academicListeningScript.onload=()=>{if(page==='academy'&&academyMode==='morning')showAcademy()};document.body.append(academicListeningScript);
 
 
 
